@@ -23,7 +23,7 @@ I chose this material for its **excellent resistance to fuel vapors and high tem
 ---
 
 ## 📷 Preview
-TBD
+![Printed part](images/printed_1.jpeg)
 
 ---
 
